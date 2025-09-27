@@ -1,0 +1,56 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#whole-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px 5px grey;
+    margin:auto;
+    margin-top: 20px;
+    padding: 20px 0px 10px 15px;
+    background-color:antiquewhite;
+}
+#whole-container h2 {
+    color: teal;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.mini-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+}
+.mini-container input {
+    padding: 10px 10px 10px 5px;
+    border: 0px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.regbutt {
+    margin-top: 5px;
+    padding: 8px 15px 8px 15px;
+    border-radius: 5px;
+    background-color: teal;
+    color: white;
+    font-weight: bold;
+    border: 0px;
+    font-size: 14px;
+}
+.first3 {
+    margin-left: 9px;
+}
+.first4 {
+    margin-left: 16px;
+}
+.first5 {
+    margin-left: 5px;
+}

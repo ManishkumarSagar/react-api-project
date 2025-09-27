@@ -1,0 +1,15 @@
+#regtble {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.regtd, .regth {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+.regtr:nth-child(even) {
+  background-color: #dddddd;
+}

@@ -1,0 +1,10 @@
+const express= require("express");
+const controller_data= require('../controller/usercontroller');
+const route= express.Router();
+route.get('/userlist',controller_data.userlist);
+route.get('/singleuserlist/:id',controller_data.singleuserlist);
+route.post('/registration',controller_data.registration);
+route.post('/login',controller_data.login);
+route.delete('/userdelete/:id',controller_data.userdelete);
+route.put('/userupdate/:id',controller_data.userupdate);
+module.exports= route;
